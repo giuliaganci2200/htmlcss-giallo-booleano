@@ -1,4 +1,18 @@
 /* Soluzione qui */
+@media screen and (min-width: 576px) {
+
+    .social-networks .btn {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .presentation img {
+        float: left;
+        margin-right: 10px;
+    }
+}
+
 @media screen and (min-width: 768px) {
     #topbar {
         justify-content: left;
@@ -104,9 +118,4 @@
     footer address {
         text-align: left;
     }
-}
-}
-
-}
-
 }
